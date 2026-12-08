@@ -269,5 +269,5 @@ solution.
 ------------------------------------------------------------------------
 
 **Project:** Decathlon Sales & Customer Analytics\
-**Prepared by:** Kathir H\
+**Prepared by:** Suraj Ruthran N\
 **Tools:** Microsoft Excel, Power Query, DAX, Canva and AI assistance
